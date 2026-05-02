@@ -10,5 +10,6 @@ Multi-threaded, CIDR support, CLI control.
 ## Installation (CentOS)
 ```bash
 sudo yum install python3 -y
-git clone https://github.com/your-group/Network-Scanner-Project.git
+git clone https://github.com/imrananwer-07/Network-Scanner-Project.git
+
 cd Network-Scanner-Project
